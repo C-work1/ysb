@@ -344,13 +344,13 @@ table.team-table td.c-name,.prov-table td.c-name{white-space:nowrap;}
 <div class="header">
   <div class="header-left">
     <h1><span class="logo-dot"></span>AI团队业绩每日看板</h1>
-    <p>数据来源:观远BI · 运营绩效看板<span class="sep">·</span>2027年1月<span class="sep">·</span>已过1天（1月目标待发布，暂用12月目标；现金按1月实收）</p>
+    <p>数据来源:观远BI · 运营绩效看板<span class="sep">·</span>2027年1月<span class="sep">·</span>已过2天（1月目标待发布，暂用12月目标；现金按1月实收）</p>
   </div>
   <div class="header-right">
     <button class="refresh-btn" onclick="refreshData()" id="refreshBtn">
       <span class="icon">🔄</span><span>刷新数据</span>
     </button>
-    <div class="last-update" id="lastUpdate">最后刷新: 2027-01-01 23:38</div>
+    <div class="last-update" id="lastUpdate">最后刷新: 2027-01-02 23:31</div>
   </div>
 </div>
 
@@ -362,29 +362,29 @@ table.team-table td.c-name,.prov-table td.c-name{white-space:nowrap;}
     <div class="card-title">⏱ 时间进度 vs 达成进度(含预估线 & 0.7倍基准线)</div>
     <div class="time-bar-row">
       <span class="time-bar-label">时间进度</span>
-      <div class="time-bar"><div class="time-bar-fill" style="width:3.2%;background:linear-gradient(90deg,var(--brand-700),var(--brand-300))">3.2%</div></div>
-      <span class="time-bar-gap c-blue">1月1日 / 31天</span>
+      <div class="time-bar"><div class="time-bar-fill" style="width:6.5%;background:linear-gradient(90deg,var(--brand-700),var(--brand-300))">6.5%</div></div>
+      <span class="time-bar-gap c-blue">1月2日 / 31天</span>
     </div>
     <div class="time-bar-row">
       <span class="time-bar-label">0.7倍基准</span>
-      <div class="time-bar"><div class="time-bar-fill" style="width:2.2%;background:linear-gradient(90deg,#34D399,#10B981)">2.2%</div></div>
+      <div class="time-bar"><div class="time-bar-fill" style="width:4.5%;background:linear-gradient(90deg,#34D399,#10B981)">4.5%</div></div>
       <span class="time-bar-gap c-green">调整后达标线</span>
     </div>
     <div class="time-bar-row">
       <span class="time-bar-label">当前达成</span>
-      <div class="time-bar"><div class="time-bar-fill" style="width:1.5%;background:linear-gradient(90deg,#F59E0B,#FBBF24)">1.5%</div><div class="time-bar-line" style="left:2.2%"></div></div>
-      <span class="time-bar-gap c-orange">vs 0.7基准 -0.7pp</span>
+      <div class="time-bar"><div class="time-bar-fill" style="width:3.3%;background:linear-gradient(90deg,#F59E0B,#FBBF24)">3.3%</div><div class="time-bar-line" style="left:4.5%"></div></div>
+      <span class="time-bar-gap c-orange">vs 0.7基准 -1.2pp</span>
     </div>
     <div class="time-bar-row">
       <span class="time-bar-label">预估完成</span>
-      <div class="time-bar"><div class="time-bar-fill" style="width:45.0%;background:linear-gradient(90deg,#EF4444,#F87171)">45.0%</div></div>
+      <div class="time-bar"><div class="time-bar-fill" style="width:51.2%;background:linear-gradient(90deg,#EF4444,#F87171)">51.2%</div></div>
       <span class="time-bar-gap c-red">预估全月</span>
     </div>
     <div class="time-summary">
-      <div class="time-summary-item"><div class="ts-val c-red">510<span class="unit">万</span></div><div class="ts-label">现金流缺口</div></div>
-      <div class="time-summary-item"><div class="ts-val c-blue">13,144<span class="unit">万</span></div><div class="ts-label">预估月末金额</div></div>
-      <div class="time-summary-item"><div class="ts-val c-red">45.0%</div><div class="ts-label">预估达成率</div></div>
-      <div class="time-summary-item"><div class="ts-val c-red">30天</div><div class="ts-label">剩30天追16,034万</div></div>
+      <div class="time-summary-item"><div class="ts-val c-red">934<span class="unit">万</span></div><div class="ts-label">现金流缺口</div></div>
+      <div class="time-summary-item"><div class="ts-val c-blue">14,926<span class="unit">万</span></div><div class="ts-label">预估月末金额</div></div>
+      <div class="time-summary-item"><div class="ts-val c-red">51.2%</div><div class="ts-label">预估达成率</div></div>
+      <div class="time-summary-item"><div class="ts-val c-red">29天</div><div class="ts-label">剩29天追14,252万</div></div>
     </div>
   </div>
 
@@ -452,14 +452,14 @@ table.team-table td.c-name,.prov-table td.c-name{white-space:nowrap;}
     <div class="supplier-grid" id="supplierYzGrid"></div>
   </div>
 
-  <div class="footer">AI团队业绩每日看板 · 自动生成于 2027-01-01 23:38 · 观远BI运营绩效看板</div>
+  <div class="footer">AI团队业绩每日看板 · 自动生成于 2027-01-02 23:31 · 观远BI运营绩效看板</div>
 </div>
 
 <script>
-var teamData = [{"name": "陈孝斌", "cash": 82.0, "target": 4061.0, "rate": 2.0, "prev_cash": 30276599.24, "bky_increment": 0.0, "bky_rank": 9, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 24, "mom": -97.3, "proj_rate": 62.6}, {"name": "孙培杰", "cash": 43.0, "target": 2095.0, "rate": 2.0, "prev_cash": 13071162.01, "bky_increment": 0.0, "bky_rank": 11, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 83, "mom": -96.7, "proj_rate": 63.6}, {"name": "曾超", "cash": 27.0, "target": 1401.0, "rate": 1.9, "prev_cash": 9343430.78, "bky_increment": 0.0, "bky_rank": 0, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 7, "mom": -97.1, "proj_rate": 59.7}, {"name": "张温馨", "cash": 65.0, "target": 3880.0, "rate": 1.7, "prev_cash": 27719312.5, "bky_increment": 0.0, "bky_rank": 16, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 18, "mom": -97.7, "proj_rate": 51.9}, {"name": "林剑武", "cash": 39.0, "target": 2694.0, "rate": 1.4, "prev_cash": 16438153.71, "bky_increment": 0.0, "bky_rank": 34, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 24, "mom": -97.6, "proj_rate": 44.9}, {"name": "温小玲", "cash": 56.0, "target": 4425.0, "rate": 1.3, "prev_cash": 32462164.92, "bky_increment": 0.0, "bky_rank": 15, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 18, "mom": -98.3, "proj_rate": 39.2}, {"name": "梁芷轩", "cash": 22.0, "target": 1943.0, "rate": 1.2, "prev_cash": 13130403.97, "bky_increment": 0.0, "bky_rank": 1, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 92, "mom": -98.3, "proj_rate": 35.1}, {"name": "李月", "cash": 47.0, "target": 4747.0, "rate": 1.0, "prev_cash": 30486887, "bky_increment": 0.0, "bky_rank": 21, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 21, "mom": -98.5, "proj_rate": 30.7}, {"name": "张常绿", "cash": 36.0, "target": 3564.0, "rate": 1.0, "prev_cash": 21319032.25, "bky_increment": 0.0, "bky_rank": 0, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 9, "mom": -98.3, "proj_rate": 31.3}];
-var provData = [{"name": "粤东+广西", "负责人": "曾超", "cash": 223.0, "target": 12912.0, "rate": 1.7, "prev_rate": 66.3, "prev_same_rate": 2.1, "bky_inc": 0.0, "yz_inc": 0, "bky_coef": "缺失", "yz_coef": 0, "bky_rank": "缺失", "yz_rank": "-", "rate_rank": 1, "mom_rank": 1, "mom_change": -0.4, "bky_agg_note": "运营汇总估算", "proj_rate": 53.5}, {"name": "粤西", "负责人": "张常绿", "cash": 201.0, "target": 16266.0, "rate": 1.2, "prev_rate": 67.7, "prev_same_rate": 2.2, "bky_inc": 0.0, "yz_inc": 0, "bky_coef": "缺失", "yz_coef": 0, "bky_rank": "缺失", "yz_rank": "-", "rate_rank": 2, "mom_rank": 19, "mom_change": -1.0, "bky_agg_note": "运营汇总估算", "proj_rate": 38.3}];
-var supplierXqBky = {"top": [{"name": "[亮健药业]帮找药", "prov": "粤西", "op": "张温馨", "inc": 72}, {"name": "御和康", "prov": "粤东", "op": "温小玲", "inc": 45}, {"name": "百年旗舰店", "prov": "粤西", "op": "张常绿", "inc": 37}, {"name": "药泽天下", "prov": "粤西", "op": "梁芷轩", "inc": 37}, {"name": "健安医药", "prov": "粤东", "op": "温小玲", "inc": 35}, {"name": "至远旗舰店", "prov": "粤西", "op": "张常绿", "inc": 34}, {"name": "柏恩医药", "prov": "粤西", "op": "张常绿", "inc": 31}, {"name": "融泰广东", "prov": "粤西", "op": "李月", "inc": 31}, {"name": "宏誉堂", "prov": "粤东", "op": "张温馨", "inc": 30}, {"name": "扬帆旗舰店", "prov": "粤西", "op": "温小玲", "inc": 27}]};
-var supplierXqYz  = {"top": [{"name": "[亮健药业]帮找药", "prov": "粤西", "op": "张温馨", "inc": 56}, {"name": "药优宝", "prov": "粤西", "op": "温小玲", "inc": 44}, {"name": "集药采", "prov": "粤西", "op": "李月", "inc": 38}, {"name": "百年旗舰店", "prov": "粤西", "op": "张常绿", "inc": 34}, {"name": "融泰广东", "prov": "粤西", "op": "李月", "inc": 32}, {"name": "至远旗舰店", "prov": "粤西", "op": "张常绿", "inc": 30}, {"name": "广东百康药业", "prov": "粤西", "op": "张温馨", "inc": 29}, {"name": "好药司", "prov": "粤东", "op": "陈孝斌", "inc": 29}, {"name": "柏恩医药", "prov": "粤西", "op": "张常绿", "inc": 27}, {"name": "药康安", "prov": "广西", "op": "林剑武", "inc": 27}]};
+var teamData = [{"name": "陈孝斌", "cash": 196.0, "target": 4061.0, "rate": 4.8, "prev_cash": 30275237.17, "bky_increment": 0.0, "bky_rank": 9, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 24, "mom": -93.5, "proj_rate": 74.8}, {"name": "孙培杰", "cash": 83.0, "target": 2095.0, "rate": 4.0, "prev_cash": 13072573.01, "bky_increment": 0.0, "bky_rank": 11, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 83, "mom": -93.6, "proj_rate": 61.4}, {"name": "张温馨", "cash": 153.0, "target": 3880.0, "rate": 3.9, "prev_cash": 27717773.91, "bky_increment": 0.0, "bky_rank": 16, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 18, "mom": -94.5, "proj_rate": 61.1}, {"name": "曾超", "cash": 52.0, "target": 1401.0, "rate": 3.7, "prev_cash": 9343430.78, "bky_increment": 0.0, "bky_rank": 0, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 7, "mom": -94.4, "proj_rate": 57.5}, {"name": "林剑武", "cash": 95.0, "target": 2694.0, "rate": 3.5, "prev_cash": 16438147.86, "bky_increment": 0.0, "bky_rank": 33, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 24, "mom": -94.2, "proj_rate": 54.7}, {"name": "温小玲", "cash": 123.0, "target": 4425.0, "rate": 2.8, "prev_cash": 32461894.32, "bky_increment": 0.0, "bky_rank": 14, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 18, "mom": -96.2, "proj_rate": 43.1}, {"name": "梁芷轩", "cash": 55.0, "target": 1943.0, "rate": 2.8, "prev_cash": 13130403.97, "bky_increment": 0.0, "bky_rank": 1, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 92, "mom": -95.8, "proj_rate": 43.9}, {"name": "李月", "cash": 114.0, "target": 4747.0, "rate": 2.4, "prev_cash": 30486941.2, "bky_increment": 0.0, "bky_rank": 20, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 21, "mom": -96.3, "proj_rate": 37.2}, {"name": "张常绿", "cash": 76.0, "target": 3564.0, "rate": 2.1, "prev_cash": 21318741.25, "bky_increment": 0.0, "bky_rank": 0, "yz_increment": 0, "yz_rank": "-", "bky_coef": 0, "yz_coef": 0, "claims": 9, "mom": -96.4, "proj_rate": 33.1}];
+var provData = [{"name": "粤东+广西", "负责人": "曾超", "cash": 502.0, "target": 12912.0, "rate": 3.9, "prev_rate": 66.3, "prev_same_rate": 4.3, "bky_inc": 0.0, "yz_inc": 0, "bky_coef": "缺失", "yz_coef": 0, "bky_rank": "缺失", "yz_rank": "-", "rate_rank": 1, "mom_rank": 2, "mom_change": -0.4, "bky_agg_note": "运营汇总估算", "proj_rate": 60.3}, {"name": "粤西", "负责人": "张常绿", "cash": 461.0, "target": 16266.0, "rate": 2.8, "prev_rate": 67.7, "prev_same_rate": 4.4, "bky_inc": 0.0, "yz_inc": 0, "bky_coef": "缺失", "yz_coef": 0, "bky_rank": "缺失", "yz_rank": "-", "rate_rank": 2, "mom_rank": 19, "mom_change": -1.6, "bky_agg_note": "运营汇总估算", "proj_rate": 43.9}];
+var supplierXqBky = {"top": [{"name": "[亮健药业]帮找药", "prov": "粤西", "op": "张温馨", "inc": 68}, {"name": "百年旗舰店", "prov": "粤西", "op": "张常绿", "inc": 46}, {"name": "御和康", "prov": "粤东", "op": "温小玲", "inc": 45}, {"name": "药泽天下", "prov": "粤西", "op": "梁芷轩", "inc": 37}, {"name": "健安医药", "prov": "粤东", "op": "温小玲", "inc": 35}, {"name": "至远旗舰店", "prov": "粤西", "op": "张常绿", "inc": 34}, {"name": "融泰广东", "prov": "粤西", "op": "李月", "inc": 31}, {"name": "宏誉堂", "prov": "粤东", "op": "张温馨", "inc": 30}, {"name": "柏恩医药", "prov": "粤西", "op": "张常绿", "inc": 28}, {"name": "一丰旗舰店", "prov": "粤东", "op": "陈孝斌", "inc": 25}]};
+var supplierXqYz  = {"top": [{"name": "[亮健药业]帮找药", "prov": "粤西", "op": "张温馨", "inc": 56}, {"name": "药优宝", "prov": "粤西", "op": "温小玲", "inc": 41}, {"name": "集药采", "prov": "粤西", "op": "李月", "inc": 35}, {"name": "百年旗舰店", "prov": "粤西", "op": "张常绿", "inc": 33}, {"name": "融泰广东", "prov": "粤西", "op": "李月", "inc": 32}, {"name": "广东百康药业", "prov": "粤西", "op": "张温馨", "inc": 29}, {"name": "好药司", "prov": "粤东", "op": "陈孝斌", "inc": 25}, {"name": "至远旗舰店", "prov": "粤西", "op": "张常绿", "inc": 25}, {"name": "药康安", "prov": "广西", "op": "林剑武", "inc": 25}, {"name": "柏恩医药", "prov": "粤西", "op": "张常绿", "inc": 24}]};
 var supplierYz    = {"top": [{"name": "百年旗舰店", "prov": "粤西", "op": "张常绿", "inc": 0}, {"name": "大康华", "prov": "粤西", "op": "-", "inc": 0}, {"name": "东莞天德", "prov": "粤东", "op": "-", "inc": 0}, {"name": "药云采", "prov": "粤东", "op": "陈孝斌", "inc": 0}, {"name": "古方琪笑", "prov": "粤西", "op": "-", "inc": 0}, {"name": "深圳俊龙", "prov": "粤东", "op": "-", "inc": 0}, {"name": "药速配", "prov": "粤东", "op": "李月", "inc": 0}, {"name": "深圳明华堂", "prov": "粤东", "op": "孙培杰", "inc": 0}, {"name": "广州龙祥", "prov": "粤西", "op": "温小玲", "inc": 0}, {"name": "广州锦航", "prov": "粤西", "op": "张温馨", "inc": 0}], "bottom": [{"name": "深圳市国华药业", "prov": "粤东", "op": "-", "inc": 0}, {"name": "广东泽润医药", "prov": "粤西", "op": "梁芷轩", "inc": 0}, {"name": "广东华泰医药", "prov": "粤东", "op": "孙培杰", "inc": 0}, {"name": "广西毕生医药集团", "prov": "广西", "op": "林剑武", "inc": 0}, {"name": "梅州康源泰医药", "prov": "粤东", "op": "孙培杰", "inc": 0}, {"name": "广西集琦医药", "prov": "广西", "op": "-", "inc": 0}, {"name": "广东启宏医药", "prov": "粤西", "op": "-", "inc": 0}, {"name": "泽源医药", "prov": "广西", "op": "林剑武", "inc": 0}, {"name": "药在线", "prov": "粤西", "op": "梁芷轩", "inc": 0}, {"name": "国药新邦", "prov": "粤西", "op": "梁芷轩", "inc": 0}]};
 
 var blue='#2E75B6',green='#10B981',orange='#F59E0B',red='#EF4444',ink700='#334155';
@@ -467,14 +467,14 @@ var names=teamData.map(function(d){return d.name;});
 
 /* ===== KPI cards (with new design system classes) ===== */
 (function(){
-  var cashColor = total_rate_var = '1.5';
+  var cashColor = total_rate_var = '3.3';
   var kpis=[
-    {label:'团队当月现金',value:'424',unit:'万',sub:'目标 29,178万',cls:'kpi-primary'},
-    {label:'当前达成率',value:'1.5',unit:'%',sub:'距目标差 28,754万',cls:'kpi-orange'},
-    {label:'日均现金',value:'424',unit:'万',sub:'日均 × 1天 = 424万',cls:'kpi-blue'},
-    {label:'预估达成率',value:'45.0',unit:'%',sub:'预估全月 13,144 / 29,178万',cls:'kpi-red'},
-    {label:'0.7倍基准线',value:'2.2',unit:'%',sub:'vs 达成率 -0.7pp',cls:'kpi-green'},
-    {label:'现金缺口',value:'510',unit:'万',sub:'落后 -1.7pp',cls:'kpi-red'}
+    {label:'团队当月现金',value:'963',unit:'万',sub:'目标 29,178万',cls:'kpi-primary'},
+    {label:'当前达成率',value:'3.3',unit:'%',sub:'距目标差 28,215万',cls:'kpi-orange'},
+    {label:'日均现金',value:'482',unit:'万',sub:'日均 × 2天 = 963万',cls:'kpi-blue'},
+    {label:'预估达成率',value:'51.2',unit:'%',sub:'预估全月 14,926 / 29,178万',cls:'kpi-red'},
+    {label:'0.7倍基准线',value:'4.5',unit:'%',sub:'vs 达成率 -1.2pp',cls:'kpi-green'},
+    {label:'现金缺口',value:'934',unit:'万',sub:'落后 -3.2pp',cls:'kpi-red'}
   ];
   var h='';
   kpis.forEach(function(k){
@@ -533,7 +533,7 @@ function refreshData(){
           status.textContent='❌ '+(s.error||'未知错误');
           setTimeout(function(){
             btn.innerHTML='<span class="icon">🔄</span><span>刷新数据</span>';
-            status.textContent='最后刷新: 2027-01-01 23:38';
+            status.textContent='最后刷新: 2027-01-02 23:31';
           },5000);
         }
       }).catch(function(){
@@ -743,4 +743,4 @@ document.getElementById('provMobileList').innerHTML=provMobileHTML;
 </script>
 </body>
 </html>
-<!-- deploy-burst: 2027-01-01 23:38:37 -->
+<!-- deploy-burst: 2027-01-02 23:31:32 -->
